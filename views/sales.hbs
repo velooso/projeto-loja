@@ -1,0 +1,10 @@
+<div class="itens-div">
+  <h2>Estes são os itens vendidos</h2>
+  <div class="itens-vendidos">
+    {{#each sales}} 
+      <ul>
+        <li>Item: {{this.item}} valor: {{this.value}}</li>
+      </ul>
+    {{/each}}
+  </div>
+</div>

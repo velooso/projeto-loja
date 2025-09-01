@@ -1,0 +1,22 @@
+<div class="div-main">
+  <h2>Dashboard</h2>
+  <p>Vendas</p>
+  <div class="dashboard">
+  <table>
+    <thead>
+      <tr>
+        <th>Item</th>
+        <th>Valor do Produto</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{#each sales}}
+      <tr>
+        <td>{{this.item}}</td>
+        <td>{{this.value}}</td>
+      </tr>
+      {{/each}}
+    </tbody>
+  </table>
+  </div>
+</div>

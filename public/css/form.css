@@ -1,0 +1,15 @@
+.title-save-sale{
+  padding-top: 5rem;
+  color: aqua;
+}
+.form-venda {
+  display: flex;
+  flex-direction: column;
+  margin: 4rem;
+}
+
+.form-venda input {
+  margin: 0.5rem;
+  padding: 0.5rem;
+  width: 100%;
+}
